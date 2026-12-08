@@ -24,5 +24,6 @@ return [
         ['nip' => '199001012015011001', 'sso_id' => 'fake-sso-0007', 'name' => 'Contoh Admin Satker Provinsi', 'email' => 'admin.satker@example.test', 'jabatan' => 'Pranata SDM Aparatur Ahli Muda', 'unit_kerja' => 'BPS Provinsi Contoh', 'satker_kode' => '3200'],
         ['nip' => '200003032024013003', 'sso_id' => 'fake-sso-0008', 'name' => 'Contoh Pegawai Provinsi Lain', 'email' => 'fiktif.tiga@example.test', 'jabatan' => 'Statistisi Ahli Pertama', 'unit_kerja' => 'BPS Provinsi Contoh Lain', 'satker_kode' => '3300'],
         ['nip' => '200004042024014004', 'sso_id' => 'fake-sso-0009', 'name' => 'Contoh Pegawai Tanpa Satker', 'email' => 'fiktif.empat@example.test', 'jabatan' => 'Statistisi Ahli Pertama', 'unit_kerja' => null],
+        ['nip' => '199606162021011003', 'sso_id' => 'fake-sso-0010', 'name' => 'Andi Wijaya, S.Tr.Stat.', 'email' => 'andi.wijaya@bps.go.id', 'jabatan' => 'Statistisi Ahli Pertama', 'unit_kerja' => 'BPS RI Pusat', 'satker_kode' => '0000'],
     ],
 ];

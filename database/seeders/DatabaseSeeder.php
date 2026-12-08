@@ -106,6 +106,19 @@ class DatabaseSeeder extends Seeder
             FormUsulan::where('user_id', $pegawaiBelum->id)->delete();
         }
 
+        // 3b. Akun Demo Pegawai Pusat Tambahan
+        User::updateOrCreate(
+            ['nip' => '199606162021011003'],
+            [
+                'name' => 'Andi Wijaya, S.Tr.Stat.',
+                'email' => 'andi.wijaya@bps.go.id',
+                'password' => $this->randomPassword(),
+                'role' => User::ROLE_PEGAWAI,
+                'jabatan' => 'Statistisi Ahli Pertama',
+                'unit_kerja' => 'BPS RI Pusat',
+            ] + self::PUSAT
+        );
+
         // 4. Admin Satuan Kerja Provinsi dan pegawai daerah (data fiktif, FR-SATKER-1)
         $this->call(SatkerDemoSeeder::class);
     }

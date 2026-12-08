@@ -148,8 +148,8 @@ class DefinitionOfDoneTest extends TestCase
     {
         $this->seed();
 
-        // 4 akun awal + 4 akun satker daerah (FR-SATKER-1, S1)
-        $this->assertSame(8, User::count());
+        // 5 akun awal + 4 akun satker daerah (FR-SATKER-1, S1)
+        $this->assertSame(9, User::count());
         foreach (User::all() as $user) {
             $this->assertFalse(Hash::check('password', $user->password), $user->nip);
         }

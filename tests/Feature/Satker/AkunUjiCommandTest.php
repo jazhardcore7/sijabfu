@@ -36,7 +36,7 @@ class AkunUjiCommandTest extends TestCase
         $hashLain = $lain->password;
 
         $this->artisan('sijabfu:akun-uji', ['--path' => $this->path])
-            ->expectsOutputToContain('8 akun diperbarui')
+            ->expectsOutputToContain('9 akun diperbarui')
             ->assertSuccessful();
 
         $md = File::get($this->path);
@@ -45,7 +45,7 @@ class AkunUjiCommandTest extends TestCase
         }
 
         preg_match_all('/\| `(\d+)` \| `([A-Za-z0-9]{16})` \|/', $md, $m, PREG_SET_ORDER);
-        $this->assertCount(8, $m);
+        $this->assertCount(9, $m);
         foreach ($m as [, $nip, $password]) {
             $this->assertTrue(Hash::check($password, User::where('nip', $nip)->value('password')), $nip);
         }
